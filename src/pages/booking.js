@@ -81,7 +81,7 @@ const BookingPage = ({ location }) => {
 
     return (
         <Layout location={location}>
-            <BookingHeader mode={mode} setMode={setMode} handleLogout={handleLogout} />
+            /*<BookingHeader mode={mode} setMode={setMode} handleLogout={handleLogout} />
             {mode == modes.WELCOME ? (
                 <Welcome clickSignUp={changeToSignUp} clickLogin={changeToLogIn} />
             ) : (
@@ -137,7 +137,9 @@ const BookingPage = ({ location }) => {
             <hr />
             <p id="disclaimer">
                 This booking system uses cookies for user-account authentication
-            </p>
+            </p>*/
+            <h2>Booking</h2>
+            <p>Booking for training is now via the ClubPal website or app.</p>
         </Layout>
     );
 };
